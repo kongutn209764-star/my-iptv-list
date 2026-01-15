@@ -1,0 +1,3 @@
+#EXTM3U
+EXTINF:-1 res="1080",KTV HD
+http://103.140.254.2:3500/live/894.m3u8
